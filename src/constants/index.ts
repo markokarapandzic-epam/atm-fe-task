@@ -1,0 +1,1 @@
+export const CARD_STORAGE_KEY = 'atm_card';
